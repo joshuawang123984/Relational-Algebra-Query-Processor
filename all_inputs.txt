@@ -1,0 +1,19 @@
+Employees (EID, Name, Age) = {
+  E1, John, 32
+  E2, Alice, 28
+  E3, Bob, 29
+}
+
+People (EID, Name, Height) = {
+  E1, John, 183
+  E2, Alice, 170
+  E3, Bob, 185
+}
+
+Queries:
+select Age > 30 (Employees)
+project EID,Name (Employees)
+join Employees.EID = People.EID (Employees, People)
+set_or (Employees, Employees)
+set_and (Employees, Employees)
+minus (Employees, Employees)
